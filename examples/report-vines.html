@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WalletPulse report — vines1vzrYbzLMRdu58ou5XTby4qAqVRLmqo36NKPTg</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; margin: 2rem auto; max-width: 760px; padding: 0 1rem; color: #1a1a2e; background: #f7f7fb; }
+  h1 { font-size: 1.4rem; margin-bottom: 0.2rem; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em; word-break: break-all; }
+  .card { background: #fff; border: 1px solid #e2e2ef; border-radius: 12px; padding: 1.2rem 1.4rem; margin: 1rem 0; }
+  .score { font-size: 2.6rem; font-weight: 700; }
+  .grade { display: inline-block; background: #9945ff; color: #fff; border-radius: 8px; padding: 0.1rem 0.6rem; font-weight: 700; margin-left: 0.5rem; vertical-align: middle; }
+  .bar-row { display: flex; align-items: center; gap: 0.6rem; margin: 0.45rem 0; }
+  .bar-label { width: 110px; font-size: 0.9rem; }
+  .bar-track { flex: 1; background: #ececf5; border-radius: 6px; height: 12px; overflow: hidden; }
+  .bar-fill { display: block; height: 100%; background: linear-gradient(90deg, #9945ff, #14f195); }
+  .bar-value { width: 90px; text-align: right; font-size: 0.9rem; }
+  table { border-collapse: collapse; width: 100%; }
+  td, th { border-bottom: 1px solid #eee; padding: 0.4rem 0.3rem; text-align: left; font-size: 0.92rem; }
+  .muted { color: #666; font-size: 0.85rem; }
+  dl { display: grid; grid-template-columns: 200px 1fr; row-gap: 0.35rem; }
+  dt { color: #555; } dd { margin: 0; }
+</style>
+</head>
+<body>
+  <h1>🩺 WalletPulse — wallet health report</h1>
+  <p class="mono">vines1vzrYbzLMRdu58ou5XTby4qAqVRLmqo36NKPTg</p>
+  <p class="muted">Fetched 2026-12-08T07:20:15.439Z from Solana mainnet public RPC. Read-only; no keys involved.</p>
+
+  <div class="card">
+    <span class="score">38.0</span><span class="grade">D</span>
+    <span class="muted"> / 100 — simple heuristic score, not a financial rating</span>
+    <div class="bar-row">
+    <span class="bar-label">Balance</span>
+    <span class="bar-track"><span class="bar-fill" style="width:2.0%"></span></span>
+    <span class="bar-value">0.6 / 30</span>
+  </div>
+    <div class="bar-row">
+    <span class="bar-label">Diversity</span>
+    <span class="bar-track"><span class="bar-fill" style="width:80.0%"></span></span>
+    <span class="bar-value">16.0 / 20</span>
+  </div>
+    <div class="bar-row">
+    <span class="bar-label">Activity</span>
+    <span class="bar-track"><span class="bar-fill" style="width:10.0%"></span></span>
+    <span class="bar-value">3.0 / 30</span>
+  </div>
+    <div class="bar-row">
+    <span class="bar-label">Reliability</span>
+    <span class="bar-track"><span class="bar-fill" style="width:92.0%"></span></span>
+    <span class="bar-value">18.4 / 20</span>
+  </div>
+  </div>
+
+  <div class="card">
+    <h2>Snapshot</h2>
+    <dl>
+      <dt>SOL balance</dt><dd>0.039869 SOL</dd>
+      <dt>Token accounts</dt><dd>8</dd>
+      <dt>Transactions inspected</dt><dd>50 most recent</dd>
+      <dt>Transactions in last 30 days</dt><dd>2</dd>
+      <dt>Failed transactions</dt><dd>4</dd>
+      <dt>Activity window</dt><dd>2022-10-03 → 2026-11-26</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h2>Token holdings (non-zero)</h2>
+    <table>
+      <tr><th>Mint</th><th>Amount</th></tr>
+      <tr><td class="mono">FbvoNxSK7tcWhgk8B57DLYWEfLagZN2qBnaUDNi18ZAc</td><td>1,054,261.463</td></tr>
+<tr><td class="mono">EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v</td><td>127.110039</td></tr>
+<tr><td class="mono">55USDUivJLe4L1kY64XK1nDPAqbphG6nRpTjk2iZ5PwG</td><td>115</td></tr>
+<tr><td class="mono">Fxgdfsy1Z5Mvh53o69s2Ev6TGxtAJ1RQ5RJ5moCpKmQZ</td><td>50</td></tr>
+<tr><td class="mono">FS66v5XYtJAFo14LiPz5HT93EUMAHmYipCfQhLpU4ss8</td><td>29.621167</td></tr>
+<tr><td class="mono">C4TJbSnUyhdKhAV2emVPMbFfazHRSXvY2sQvk3sh4XjE</td><td>16</td></tr>
+<tr><td class="mono">HyU5k4ZKMkLNnbuZDAGvwxTXbxubAcdJNYcotAre2fBL</td><td>1</td></tr>
+    </table>
+  </div>
+
+  <p class="muted">Score formula: Balance 30·SOL/(SOL+2); Diversity 2 pts per token account (max 20);
+  Activity 1.5 pts per tx in the last 30 days (max 30); Reliability = share of recent tx that did not error (max 20).
+  Built with WalletPulse for the Superteam Vietnam Winter Challenge.</p>
+</body>
+</html>

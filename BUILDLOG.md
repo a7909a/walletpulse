@@ -57,3 +57,24 @@ keys or funds.
 - Prepare the Winter Challenge registration materials and workshop plan
   (user steps), then record Race Update #1 once the challenge opens
   (submissions open 2026-12-10; Race Updates deadline 2027-01-19).
+
+## 2026-12-11 — Friendlier token labels
+
+**Done today**
+- `src/tokens.ts` — a small, hand-checked map of 15 major mints to symbols
+  (wSOL, USDC, USDT, mSOL, JitoSOL, bSOL, JUP, PYTH, RAY, ORCA, BONK, WIF,
+  POPCAT, MEW, HNT). Unknown mints are shown shortened and never guessed —
+  a wrong symbol is worse than no symbol.
+- HTML report holdings now lead with the symbol (full mint kept alongside);
+  CLI top-holdings lines use the same label.
+- `test/tokens.test.ts` — 4 new tests (known mint, unknown mint, label
+  format, shortening).
+
+**Verified today**
+- `npm run typecheck` clean; `npm test` 11/11 passing (7 scoring + 4 labels).
+- Rendered a synthetic report: USDC and BONK rows show symbols, an unknown
+  mint shows the raw mint with no invented symbol.
+
+**Next**
+- Large-transfer flags in the activity section (roadmap). Race Update #2
+  approved by the user on 2026-12-12 and prepared from this progress.

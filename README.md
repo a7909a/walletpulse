@@ -46,16 +46,17 @@ in [`examples/`](examples/).
 ## Layout
 
 - `src/health.ts` — scoring logic (pure, unit-tested, no network)
+- `src/tokens.ts` — hand-checked symbol labels for major mints (unknown mints are never guessed)
 - `src/rpc.ts` — read-only RPC fetching via `@solana/kit`
 - `src/report.ts` — standalone HTML report rendering
 - `src/cli.ts` — command-line entry point
-- `test/health.test.ts` — scoring tests
+- `test/` — scoring and token-label tests
 - `BUILDLOG.md` — an honest, dated log of what was actually built, in order
 
 ## Roadmap
 
 - [x] MVP: balance, token accounts, recent activity, health score, CLI + HTML
-- [ ] Friendlier token labels (known mint → symbol) in the report
+- [x] Friendlier token labels (known mint → symbol) in the report
 - [ ] Large-transfer flags in the activity section
 - [ ] Static project page
 

@@ -3,6 +3,7 @@
  * (inline CSS, no external assets) that can be opened in any browser.
  */
 import { computeHealth, type WalletData } from "./health.js";
+import { tokenSymbol } from "./tokens.js";
 
 function esc(s: string): string {
   return s
@@ -34,7 +35,7 @@ export function renderHtmlReport(data: WalletData): string {
     ? shown
         .map(
           (h) =>
-            `<tr><td class="mono">${esc(h.mint)}</td><td>${h.amount.toLocaleString("en-US", { maximumFractionDigits: 6 })}</td></tr>`,
+            `<tr><td>${tokenSymbol(h.mint) ? `<strong>${esc(tokenSymbol(h.mint)!)}</strong> ` : ""}<span class="mono muted">${esc(h.mint)}</span></td><td>${h.amount.toLocaleString("en-US", { maximumFractionDigits: 6 })}</td></tr>`,
         )
         .join("\n") +
       (data.tokenHoldings.length > MAX_ROWS
@@ -96,7 +97,7 @@ export function renderHtmlReport(data: WalletData): string {
   <div class="card">
     <h2>Token holdings (non-zero)</h2>
     <table>
-      <tr><th>Mint</th><th>Amount</th></tr>
+      <tr><th>Token</th><th>Amount</th></tr>
       ${holdingsRows}
     </table>
   </div>

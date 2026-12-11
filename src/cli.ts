@@ -12,6 +12,7 @@ import { writeFile } from "node:fs/promises";
 import { computeHealth, type WalletData } from "./health.js";
 import { fetchWalletData } from "./rpc.js";
 import { renderHtmlReport } from "./report.js";
+import { tokenLabel } from "./tokens.js";
 
 function fmtDate(unixSeconds: number | null): string {
   if (unixSeconds === null) return "—";
@@ -39,7 +40,7 @@ function textSummary(data: WalletData): string {
   if (data.tokenHoldings.length) {
     lines.push(``, `Top token holdings:`);
     for (const t of data.tokenHoldings.slice(0, 5)) {
-      lines.push(`  ${t.mint}  ${t.amount.toLocaleString("en-US", { maximumFractionDigits: 6 })}`);
+      lines.push(`  ${tokenLabel(t.mint)}  ${t.amount.toLocaleString("en-US", { maximumFractionDigits: 6 })}`);
     }
   }
   return lines.join("\n");
